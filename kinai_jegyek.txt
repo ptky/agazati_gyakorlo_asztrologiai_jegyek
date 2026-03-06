@@ -1,0 +1,12 @@
+1/Patkány
+2/Bivaly
+3/Tigris
+4/Nyúl
+5/Sárkány
+6/Kígyó
+7/Ló
+8/Kecske
+9/Majom
+10/Kakas
+11/Kutya
+12/Disznó
